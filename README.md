@@ -11,6 +11,10 @@ img/dbgnome-double-helix.webp   dbGnome double helix diagram
 img/dbgnome-footprint.webp      dbGnome footprint diagram
 ```
 
+## Address
+
+Live at https://www.accudaq.com/. `og-image.jpg` is the link preview image used by LinkedIn and other sites.
+
 ## Deploying
 
 This is a static site with no build step. On Cloudflare Pages, connect this repository, leave the build command empty and set the output directory to `/`.
